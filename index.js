@@ -2,6 +2,3 @@
 //hehe
 ỳtuqsg
 //jijijthe
-//jijij
-gdgdhcbm
-saii
